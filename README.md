@@ -1,2 +1,26 @@
 # Landscape-classifier
-This project combines 3 models with defferent architecture to classify whether a selected image is a landscape photo or not, if true the selected image is moved to a another folder.
+This project combines three models with different architectures to perform binary classification of landscape images; if the classification is positive, the selected image is moved to another folder.
+
+# Why this project?
+It all started with my friend Emeric, who wanted to share with his friend the landscape pictures he took during his exchange year in China. Yet Emeric encountered a major problem; During his journey he took about 12 thousand pictures (pictures with friends, cars, animals... etc). So, Classifying landscape images manually would take him more than two weeks (let's admit it, it is very boring). Therefore, I kindly offered my help by designing this project.
+
+# Dataset
+The dataset used to train the models was divided into three main folders: *Train*, *Test*, *Validation* datatset. Each split into two subfolders: ```0``` and ```1```, Where ```1``` represents landscape images dataset, and ```0``` images of:
+- Cars.
+- Flowers.
+- Groupe of friends.
+- Aircrafts.
+- Human faces.
+- Cats and dogs.
+
+## Datasets source:
+[Landscape images dataset]()
+[Friendship images datasets]()
+[Cars]()
+[Flowers]()
+[Aircraft images dataset]()
+[Human faces dataset]()
+[Cats and dogs images dataset]()
+
+# Project Architecture
+As mentiened in the description, this project combines three models
