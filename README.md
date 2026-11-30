@@ -14,13 +14,13 @@ The dataset used to train the models was divided into three main folders: *Train
 - Cats and dogs.
 
 ## Datasets source:
-[Landscape images dataset]()
-[Friendship images datasets]()
-[Cars]()
-[Flowers]()
-[Aircraft images dataset]()
-[Human faces dataset]()
-[Cats and dogs images dataset]()
+- [Landscape images dataset]()
+- [Friendship images datasets]()
+- [Cars images dataset]()
+- [Flowersimages dataset]()
+- [Aircraft images dataset]()
+- [Human faces images dataset]()
+- [Cats and dogs images dataset]()
 
 # Project Architecture
 As mentiened in the description, this project combines three models
