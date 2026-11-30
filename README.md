@@ -17,7 +17,7 @@ The dataset used to train the models was divided into three main folders: *Train
 - [Landscape images dataset]()
 - [Friendship images datasets]()
 - [Cars images dataset]()
-- [Flowersimages dataset]()
+- [Flowers images dataset]()
 - [Aircraft images dataset]()
 - [Human faces images dataset]()
 - [Cats and dogs images dataset]()
