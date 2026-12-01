@@ -24,9 +24,9 @@ The dataset used to train the models was divided into three main folders: *Train
 
 # Project Architecture
 As mentiened in the description, this project combines three models
-## Model 1:
-Transfer Learning EfficientNetV2B0, feature extraction, fine tuning
-## Model 2:
-CNN-based model
-## Model 3:
-Fine Tuned
+## Model 1: The first model uses transfer learning with EfficientNetV2B0 as the backbone and applies feature extraction, then fine tuned.
+
+## Model 2: The second model uses transfer learning with EfficientNetV2B0 as the backbone and applies feature extraction.
+
+## Model 3: CNN-based model with a data augmentation layer that performs a random flip (```horizontal_and_vertical```), a random rotation of 0.5 and a normalization layer.
+
