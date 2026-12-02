@@ -57,4 +57,4 @@ Summary:
 The second and third models both take the output folder of the first model as their input. The second model verifies the classification and moves any rejected images (those it classifies as not being landscape pictures) back to the first model’s input folder. Likewise, the third model scans the output folder to confirm that only landscape pictures remain; if it finds a non-landscape image, it also moves that image back to the input folder. Therefore, the output of both the second and third models becomes input to the first model.
 
 # Appendix
-The choice of pipeline for this project was mainly motivated by my desire to challenge myself to build a binary classification model using different architectures and to combine them in a single project.
+he choice of this project's pipeline was mainly motivated by the challenge of building a binary classification model using different architectures and combining them in one single project.
